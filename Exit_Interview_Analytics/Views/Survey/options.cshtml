@@ -1,0 +1,8 @@
+@model List<Exit_Interview_Analytics.Models.Option>
+
+    <select name="SelectedOption" class="form-control">
+        @foreach (var option in Model)
+    {
+        <option value="@option.OptionId">@option.OptionText</option>
+    }
+    </select>

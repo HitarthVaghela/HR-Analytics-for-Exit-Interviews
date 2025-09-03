@@ -1,0 +1,215 @@
+@model Exit_Interview_Analytics.Models.SurveyViewModel
+
+@{
+    ViewData["Title"] = "Exit Interview Survey";
+}
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <h2 class="text-center mb-4">Exit Interview Survey</h2>
+            <div class="card shadow-lg border-0">
+                <div class="card-body p-5">
+                    <form asp-action="Create" method="post">
+                        <!-- Employee Code -->
+                        <div class="form-group mb-4">
+                            <label asp-for="SurveyResponse.EmployeeCode" class="form-label">Employee Code</label>
+                            <input asp-for="SurveyResponse.EmployeeCode" class="form-control" value="@(Model.SurveyResponse.EmployeeCode ?? "")" />
+                            <span asp-validation-for="SurveyResponse.EmployeeCode" class="text-danger"></span>
+                        </div>
+
+                        <!-- Question 1: Multiple Choice (Reason for Leaving) -->
+                        <div class="mb-5">
+                            <h4 class="mb-3">Question 1: Please specify the reason(s) for leaving (Select all that apply)</h4>
+                            <div class="card">
+                                <div class="card-body">
+                                    @{
+                                        var mcQuestion = Model.Questions.FirstOrDefault(q => q.QuestionType == "MultipleChoice");
+                                        var mcResponse = mcQuestion != null ? Model.MultipleChoiceResponses.FirstOrDefault(a => a.QuestionKey == mcQuestion.QuestionKey) : null;
+                                        var mcIndex = mcResponse != null ? Model.MultipleChoiceResponses.IndexOf(mcResponse) : 0;
+                                        var selectedOptions = mcResponse != null && !string.IsNullOrEmpty(mcResponse.SelectedOption) ? mcResponse.SelectedOption.Split(',').ToList() : new List<string>();
+                                    }
+                                    @if (mcQuestion != null)
+                                    {
+                                    <div class="mb-3">
+                                        @foreach (var option in Model.Options.Where(o => o.SurveyQuestionId == mcQuestion.Id))
+                                            {
+                                        <div class="form-check">
+                                            <input type="checkbox" class="form-check-input"
+                                                   name="MultipleChoiceResponses[@mcIndex].SelectedOption"
+                                                   value="@option.OptionValue"
+                                                   id="mc_@option.Id"
+                                                   @(selectedOptions.Contains(option.OptionValue) ? "checked" : "") />
+                                            <label class="form-check-label" for="mc_@option.Id">
+                                                @option.OptionText
+                                            </label>
+                                            @if (option.IsOther)
+                                                    {
+                                            <input type="text" class="form-control mt-2"
+                                                   name="MultipleChoiceResponses[@mcIndex].OtherText"
+                                                   value="@(mcResponse?.OtherText ?? "")"
+                                                   placeholder="Specify reason" />
+                                                    }
+                                            <input type="hidden" name="MultipleChoiceResponses[@mcIndex].QuestionId" value="@mcQuestion.Id" />
+                                            <input type="hidden" name="MultipleChoiceResponses[@mcIndex].QuestionKey" value="@mcQuestion.QuestionKey" />
+                                            <input type="hidden" name="MultipleChoiceResponses[@mcIndex].IsOther" value="@(option.IsOther.ToString().ToLower())" />
+                                        </div>
+                                            }
+                                        <span class="text-danger" id="mc-error-@(mcQuestion?.Id ?? 0)" style="display:none;">
+                                            Please select at least one option.
+                                        </span>
+                                    </div>
+                                    }
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Question 2: Rating Questions -->
+                        <div class="mb-5">
+                            <h4>Question 2: Please rate the following aspects at CHARUSAT on a scale of 1 to 10</h4>
+                            @foreach (var question in Model.Questions.Where(q => q.QuestionType == "Rating"))
+                            {
+                                var ratingResponse = Model.RatingResponses.FirstOrDefault(a => a.QuestionKey == question.QuestionKey);
+                                var ratingIndex = Model.RatingResponses.IndexOf(ratingResponse ?? new RatingResponse { QuestionKey = question.QuestionKey });
+                            <div class="mb-4">
+                                <h5>@question.QuestionText</h5>
+                                <div class="form-group">
+                                    <input type="range" class="form-range"
+                                           name="RatingResponses[@ratingIndex].Rating"
+                                           min="1" max="10" step="1"
+                                           value="@(ratingResponse?.Rating > 0 ? ratingResponse.Rating : 5)"
+                                           oninput="this.nextElementSibling.value = this.value"
+                                           required />
+                                    <output>@(ratingResponse?.Rating > 0 ? ratingResponse.Rating : 5)</output>
+                                    <input type="hidden" name="RatingResponses[@ratingIndex].QuestionId" value="@question.Id" />
+                                    <input type="hidden" name="RatingResponses[@ratingIndex].QuestionKey" value="@question.QuestionKey" />
+                                    @if (ViewContext.ModelState[$"RatingResponses[{ratingIndex}].Rating"]?.Errors.Any() == true)
+                                        {
+                                    <span class="text-danger">
+                                        @ViewContext.ModelState[$"RatingResponses[{ratingIndex}].Rating"].Errors.First().ErrorMessage
+                                    </span>
+                                        }
+                                </div>
+                            </div>
+                            }
+                        </div>
+
+                        <!-- Question 3: Yes/No Questions with Justification -->
+                        <div class="mb-5">
+                            <h4 class="mb-3">Question 3: Please answer in 'YES' or 'NO' the following questions</h4>
+                            <div class="card">
+                                <div class="card-body">
+                                    @foreach (var question in Model.Questions.Where(q => q.QuestionType == "YesNo"))
+                                    {
+                                        var yesNoResponse = Model.YesNoResponses.FirstOrDefault(a => a.QuestionKey == question.QuestionKey);
+                                        var yesNoIndex = Model.YesNoResponses.IndexOf(yesNoResponse ?? new YesNoResponse { QuestionKey = question.QuestionKey });
+                                        var justificationId = $"justification{question.Id}";
+                                    <div class="mb-3">
+                                        <label class="form-label">@question.QuestionText</label>
+                                        <div class="form-check">
+                                            <input type="radio" class="form-check-input"
+                                                   name="YesNoResponses[@yesNoIndex].Answer"
+                                                   value="Yes" required
+                                                   id="yes_@question.Id"
+                                                   @(yesNoResponse?.Answer == "Yes" ? "checked" : "")
+                                                   onchange="toggleJustification(this, '@justificationId')" />
+                                            <label class="form-check-label" for="yes_@question.Id">Yes</label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input type="radio" class="form-check-input"
+                                                   name="YesNoResponses[@yesNoIndex].Answer"
+                                                   value="No"
+                                                   id="no_@question.Id"
+                                                   @(yesNoResponse?.Answer == "No" ? "checked" : "")
+                                                   onchange="toggleJustification(this, '@justificationId')" />
+                                            <label class="form-check-label" for="no_@question.Id">No</label>
+                                        </div>
+                                        <div id="@justificationId" class="mt-3 @(yesNoResponse?.Answer == "No" ? "" : "d-none")">
+                                            <label class="form-label">Please provide justification:</label>
+                                            <textarea class="form-control"
+                                                      name="YesNoResponses[@yesNoIndex].Justification"
+                                                      rows="3">@(yesNoResponse?.Justification ?? "")</textarea>
+                                        </div>
+                                        <input type="hidden" name="YesNoResponses[@yesNoIndex].QuestionId" value="@question.Id" />
+                                        <input type="hidden" name="YesNoResponses[@yesNoIndex].QuestionKey" value="@question.QuestionKey" />
+                                    </div>
+                                    }
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Question 4: Descriptive Questions -->
+                        <div class="mb-5">
+                            <h4 class="mb-3">Question 4: Descriptive Questions</h4>
+                            <div class="card">
+                                <div class="card-body">
+                                    @foreach (var question in Model.Questions.Where(q => q.QuestionType == "Descriptive"))
+                                    {
+                                        var descResponse = Model.DescriptiveResponses.FirstOrDefault(a => a.QuestionKey == question.QuestionKey);
+                                        var descIndex = Model.DescriptiveResponses.IndexOf(descResponse ?? new DescriptiveResponse { QuestionKey = question.QuestionKey });
+                                    <div class="mb-3">
+                                        <label class="form-label">@question.QuestionText</label>
+                                        <textarea class="form-control"
+                                                  name="DescriptiveResponses[@descIndex].AnswerText"
+                                                  rows="3">@(descResponse?.AnswerText ?? "")</textarea>
+                                        <input type="hidden" name="DescriptiveResponses[@descIndex].QuestionId" value="@question.Id" />
+                                        <input type="hidden" name="DescriptiveResponses[@descIndex].QuestionKey" value="@question.QuestionKey" />
+                                    </div>
+                                    }
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-primary">Submit Survey</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        function toggleJustification(radio, justificationId) {
+            const justification = document.getElementById(justificationId);
+            if (radio.value === 'No') {
+                justification.classList.remove('d-none');
+            } else {
+                justification.classList.add('d-none');
+            }
+        }
+
+        document.querySelector('form').addEventListener('submit', function (e) {
+            @if (Model.Questions.Any(q => q.QuestionType == "MultipleChoice"))
+            {
+                var mcQuestion = Model.Questions.First(q => q.QuestionType == "MultipleChoice");
+                var mcIndex = Model.MultipleChoiceResponses.IndexOf(Model.MultipleChoiceResponses.FirstOrDefault(a => a.QuestionKey == mcQuestion.QuestionKey) ?? new MultipleChoiceResponse { QuestionKey = mcQuestion.QuestionKey });
+                <text>
+                const mcCheckboxes = document.querySelectorAll('input[name="MultipleChoiceResponses[@mcIndex].SelectedOption"]');
+                const isAnySelected = Array.from(mcCheckboxes).some(checkbox => checkbox.checked);
+                const mcError = document.getElementById('mc-error-@(mcQuestion?.Id ?? 0)');
+                if (!isAnySelected) {
+                    mcError.style.display = 'block';
+                    e.preventDefault();
+                } else {
+                    mcError.style.display = 'none';
+                    // Combine selected options into a comma-separated string
+                    const selectedOptions = Array.from(mcCheckboxes)
+                        .filter(checkbox => checkbox.checked)
+                        .map(checkbox => checkbox.value);
+                    const hiddenInput = document.createElement('input');
+                    hiddenInput.type = 'hidden';
+                    hiddenInput.name = 'MultipleChoiceResponses[@mcIndex].SelectedOption';
+                    hiddenInput.value = selectedOptions.join(',');
+                    this.appendChild(hiddenInput);
+                }
+                </text>
+            }
+        });
+
+        // Removed the JavaScript for enabling/disabling OtherText since it's now always enabled
+    </script>
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

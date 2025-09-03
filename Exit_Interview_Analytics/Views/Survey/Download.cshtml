@@ -1,0 +1,62 @@
+@{
+    ViewData["Title"] = "Download Exit Interview Report";
+}
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow">
+                <div class="card-header bg-dark text-white">
+                    <h4 class="mb-0">
+                        <i class="fas fa-file-pdf me-2"></i>Download Exit Interview Report
+                    </h4>
+                </div>
+                <div class="card-body">
+                    <form asp-controller="Survey" asp-action="DownloadPdf" method="get">
+                        <div class="mb-4">
+                            <label for="employeeCode" class="form-label">Employee Code</label>
+                            <div class="input-group">
+                                <span class="input-group-text">
+                                    <i class="fas fa-id-card"></i>
+                                </span>
+                                <input type="text" class="form-control" id="employeeCode" name="employeeCode"
+                                       placeholder="Enter Employee Code (e.g., AB1234)" 
+                                       pattern="^[A-Z]{2}\d{4}$"
+                                       title="Employee Code must be 2 uppercase letters followed by 4 digits"
+                                       required>
+                            </div>
+                            <small class="text-muted">Format: 2 uppercase letters followed by 4 digits (e.g., AB1234)</small>
+                        </div>
+
+                        @if (TempData["Error"] != null)
+                        {
+                            <div class="alert alert-danger" role="alert">
+                                <i class="fas fa-exclamation-circle me-2"></i>@TempData["Error"]
+                            </div>
+                        }
+
+                        <button type="submit" class="btn btn-primary w-100">
+                            <i class="fas fa-download me-2"></i>Download PDF Report
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Add client-side validation
+        document.getElementById('employeeCode').addEventListener('input', function(e) {
+            const input = e.target;
+            const pattern = /^[A-Z]{2}\d{4}$/;
+            
+            if (input.value && !pattern.test(input.value)) {
+                input.setCustomValidity('Employee Code must be 2 uppercase letters followed by 4 digits');
+            } else {
+                input.setCustomValidity('');
+            }
+        });
+    </script>
+} 

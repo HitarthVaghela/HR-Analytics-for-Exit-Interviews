@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Exit_Interview_Analytics",
+    "\\Exit_Interview_Analytics\\Models",
+    "\\Exit_Interview_Analytics\\Repositories",
+    "\\Exit_Interview_Analytics\\Views",
+    "\\Exit_Interview_Analytics\\Views\\ExitInterviewPdf",
+    "\\Exit_Interview_Analytics\\Views\\Home",
+    "\\Exit_Interview_Analytics\\Views\\Survey",
+    "\\Exit_Interview_Analytics\\wwwroot",
+    "\\Exit_Interview_Analytics\\wwwroot\\css"
+  ],
+  "SelectedNode": "\\Exit_Interview_Analytics\\Views\\Home\\Index.cshtml",
+  "PreviewInSolutionExplorer": false
+}

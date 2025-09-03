@@ -1,0 +1,213 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Sem-4\\.NET\\Exit_Interview_Analytics\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0A7B7E83-9513-422B-B838-B45DD7155E4B}|Exit_Interview_Analytics\\Exit_Interview_Analytics.csproj|d:\\sem-4\\.net\\exit_interview_analytics\\exit_interview_analytics\\views\\survey\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0A7B7E83-9513-422B-B838-B45DD7155E4B}|Exit_Interview_Analytics\\Exit_Interview_Analytics.csproj|solutionrelative:exit_interview_analytics\\views\\survey\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A7B7E83-9513-422B-B838-B45DD7155E4B}|Exit_Interview_Analytics\\Exit_Interview_Analytics.csproj|d:\\sem-4\\.net\\exit_interview_analytics\\exit_interview_analytics\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A7B7E83-9513-422B-B838-B45DD7155E4B}|Exit_Interview_Analytics\\Exit_Interview_Analytics.csproj|solutionrelative:exit_interview_analytics\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A7B7E83-9513-422B-B838-B45DD7155E4B}|Exit_Interview_Analytics\\Exit_Interview_Analytics.csproj|d:\\sem-4\\.net\\exit_interview_analytics\\exit_interview_analytics\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0A7B7E83-9513-422B-B838-B45DD7155E4B}|Exit_Interview_Analytics\\Exit_Interview_Analytics.csproj|solutionrelative:exit_interview_analytics\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A7B7E83-9513-422B-B838-B45DD7155E4B}|Exit_Interview_Analytics\\Exit_Interview_Analytics.csproj|d:\\sem-4\\.net\\exit_interview_analytics\\exit_interview_analytics\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0A7B7E83-9513-422B-B838-B45DD7155E4B}|Exit_Interview_Analytics\\Exit_Interview_Analytics.csproj|solutionrelative:exit_interview_analytics\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A7B7E83-9513-422B-B838-B45DD7155E4B}|Exit_Interview_Analytics\\Exit_Interview_Analytics.csproj|d:\\sem-4\\.net\\exit_interview_analytics\\exit_interview_analytics\\models\\surveyviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A7B7E83-9513-422B-B838-B45DD7155E4B}|Exit_Interview_Analytics\\Exit_Interview_Analytics.csproj|solutionrelative:exit_interview_analytics\\models\\surveyviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A7B7E83-9513-422B-B838-B45DD7155E4B}|Exit_Interview_Analytics\\Exit_Interview_Analytics.csproj|d:\\sem-4\\.net\\exit_interview_analytics\\exit_interview_analytics\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A7B7E83-9513-422B-B838-B45DD7155E4B}|Exit_Interview_Analytics\\Exit_Interview_Analytics.csproj|solutionrelative:exit_interview_analytics\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A7B7E83-9513-422B-B838-B45DD7155E4B}|Exit_Interview_Analytics\\Exit_Interview_Analytics.csproj|d:\\sem-4\\.net\\exit_interview_analytics\\exit_interview_analytics\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A7B7E83-9513-422B-B838-B45DD7155E4B}|Exit_Interview_Analytics\\Exit_Interview_Analytics.csproj|solutionrelative:exit_interview_analytics\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A7B7E83-9513-422B-B838-B45DD7155E4B}|Exit_Interview_Analytics\\Exit_Interview_Analytics.csproj|d:\\sem-4\\.net\\exit_interview_analytics\\exit_interview_analytics\\models\\surveyquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A7B7E83-9513-422B-B838-B45DD7155E4B}|Exit_Interview_Analytics\\Exit_Interview_Analytics.csproj|solutionrelative:exit_interview_analytics\\models\\surveyquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A7B7E83-9513-422B-B838-B45DD7155E4B}|Exit_Interview_Analytics\\Exit_Interview_Analytics.csproj|d:\\sem-4\\.net\\exit_interview_analytics\\exit_interview_analytics\\controllers\\surveycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A7B7E83-9513-422B-B838-B45DD7155E4B}|Exit_Interview_Analytics\\Exit_Interview_Analytics.csproj|solutionrelative:exit_interview_analytics\\controllers\\surveycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A7B7E83-9513-422B-B838-B45DD7155E4B}|Exit_Interview_Analytics\\Exit_Interview_Analytics.csproj|d:\\sem-4\\.net\\exit_interview_analytics\\exit_interview_analytics\\documents\\exitinterviewreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A7B7E83-9513-422B-B838-B45DD7155E4B}|Exit_Interview_Analytics\\Exit_Interview_Analytics.csproj|solutionrelative:exit_interview_analytics\\documents\\exitinterviewreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A7B7E83-9513-422B-B838-B45DD7155E4B}|Exit_Interview_Analytics\\Exit_Interview_Analytics.csproj|d:\\sem-4\\.net\\exit_interview_analytics\\exit_interview_analytics\\models\\surveyresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A7B7E83-9513-422B-B838-B45DD7155E4B}|Exit_Interview_Analytics\\Exit_Interview_Analytics.csproj|solutionrelative:exit_interview_analytics\\models\\surveyresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A7B7E83-9513-422B-B838-B45DD7155E4B}|Exit_Interview_Analytics\\Exit_Interview_Analytics.csproj|d:\\sem-4\\.net\\exit_interview_analytics\\exit_interview_analytics\\views\\survey\\download.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0A7B7E83-9513-422B-B838-B45DD7155E4B}|Exit_Interview_Analytics\\Exit_Interview_Analytics.csproj|solutionrelative:exit_interview_analytics\\views\\survey\\download.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Sem-4\\.NET\\Exit_Interview_Analytics\\Exit_Interview_Analytics\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Exit_Interview_Analytics\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Sem-4\\.NET\\Exit_Interview_Analytics\\Exit_Interview_Analytics\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Exit_Interview_Analytics\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-17T03:50:10.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Sem-4\\.NET\\Exit_Interview_Analytics\\Exit_Interview_Analytics\\appsettings.json",
+              "RelativeDocumentMoniker": "Exit_Interview_Analytics\\appsettings.json",
+              "ToolTip": "D:\\Sem-4\\.NET\\Exit_Interview_Analytics\\Exit_Interview_Analytics\\appsettings.json",
+              "RelativeToolTip": "Exit_Interview_Analytics\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-16T06:10:57.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\Sem-4\\.NET\\Exit_Interview_Analytics\\Exit_Interview_Analytics\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "Exit_Interview_Analytics\\Models\\Employee.cs",
+              "ToolTip": "D:\\Sem-4\\.NET\\Exit_Interview_Analytics\\Exit_Interview_Analytics\\Models\\Employee.cs",
+              "RelativeToolTip": "Exit_Interview_Analytics\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-16T06:05:06.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Sem-4\\.NET\\Exit_Interview_Analytics\\Exit_Interview_Analytics\\Views\\Survey\\Create.cshtml",
+              "RelativeDocumentMoniker": "Exit_Interview_Analytics\\Views\\Survey\\Create.cshtml",
+              "ToolTip": "D:\\Sem-4\\.NET\\Exit_Interview_Analytics\\Exit_Interview_Analytics\\Views\\Survey\\Create.cshtml",
+              "RelativeToolTip": "Exit_Interview_Analytics\\Views\\Survey\\Create.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-15T13:37:25.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SurveyViewModel.cs",
+              "DocumentMoniker": "D:\\Sem-4\\.NET\\Exit_Interview_Analytics\\Exit_Interview_Analytics\\Models\\SurveyViewModel.cs",
+              "RelativeDocumentMoniker": "Exit_Interview_Analytics\\Models\\SurveyViewModel.cs",
+              "ToolTip": "D:\\Sem-4\\.NET\\Exit_Interview_Analytics\\Exit_Interview_Analytics\\Models\\SurveyViewModel.cs",
+              "RelativeToolTip": "Exit_Interview_Analytics\\Models\\SurveyViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T11:01:49.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\Sem-4\\.NET\\Exit_Interview_Analytics\\Exit_Interview_Analytics\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Exit_Interview_Analytics\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\Sem-4\\.NET\\Exit_Interview_Analytics\\Exit_Interview_Analytics\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Exit_Interview_Analytics\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T06:32:29.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Sem-4\\.NET\\Exit_Interview_Analytics\\Exit_Interview_Analytics\\Program.cs",
+              "RelativeDocumentMoniker": "Exit_Interview_Analytics\\Program.cs",
+              "ToolTip": "D:\\Sem-4\\.NET\\Exit_Interview_Analytics\\Exit_Interview_Analytics\\Program.cs",
+              "RelativeToolTip": "Exit_Interview_Analytics\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAuwC8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T10:41:18.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SurveyQuestion.cs",
+              "DocumentMoniker": "D:\\Sem-4\\.NET\\Exit_Interview_Analytics\\Exit_Interview_Analytics\\Models\\SurveyQuestion.cs",
+              "RelativeDocumentMoniker": "Exit_Interview_Analytics\\Models\\SurveyQuestion.cs",
+              "ToolTip": "D:\\Sem-4\\.NET\\Exit_Interview_Analytics\\Exit_Interview_Analytics\\Models\\SurveyQuestion.cs",
+              "RelativeToolTip": "Exit_Interview_Analytics\\Models\\SurveyQuestion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-16T05:48:50.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SurveyController.cs",
+              "DocumentMoniker": "D:\\Sem-4\\.NET\\Exit_Interview_Analytics\\Exit_Interview_Analytics\\Controllers\\SurveyController.cs",
+              "RelativeDocumentMoniker": "Exit_Interview_Analytics\\Controllers\\SurveyController.cs",
+              "ToolTip": "D:\\Sem-4\\.NET\\Exit_Interview_Analytics\\Exit_Interview_Analytics\\Controllers\\SurveyController.cs",
+              "RelativeToolTip": "Exit_Interview_Analytics\\Controllers\\SurveyController.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAwwGgAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T14:06:36.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ExitInterviewReport.cs",
+              "DocumentMoniker": "D:\\Sem-4\\.NET\\Exit_Interview_Analytics\\Exit_Interview_Analytics\\Documents\\ExitInterviewReport.cs",
+              "RelativeDocumentMoniker": "Exit_Interview_Analytics\\Documents\\ExitInterviewReport.cs",
+              "ToolTip": "D:\\Sem-4\\.NET\\Exit_Interview_Analytics\\Exit_Interview_Analytics\\Documents\\ExitInterviewReport.cs",
+              "RelativeToolTip": "Exit_Interview_Analytics\\Documents\\ExitInterviewReport.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAuwIAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-16T06:57:49.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SurveyResponse.cs",
+              "DocumentMoniker": "D:\\Sem-4\\.NET\\Exit_Interview_Analytics\\Exit_Interview_Analytics\\Models\\SurveyResponse.cs",
+              "RelativeDocumentMoniker": "Exit_Interview_Analytics\\Models\\SurveyResponse.cs",
+              "ToolTip": "D:\\Sem-4\\.NET\\Exit_Interview_Analytics\\Exit_Interview_Analytics\\Models\\SurveyResponse.cs",
+              "RelativeToolTip": "Exit_Interview_Analytics\\Models\\SurveyResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T05:59:39.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Download.cshtml",
+              "DocumentMoniker": "D:\\Sem-4\\.NET\\Exit_Interview_Analytics\\Exit_Interview_Analytics\\Views\\Survey\\Download.cshtml",
+              "RelativeDocumentMoniker": "Exit_Interview_Analytics\\Views\\Survey\\Download.cshtml",
+              "ToolTip": "D:\\Sem-4\\.NET\\Exit_Interview_Analytics\\Exit_Interview_Analytics\\Views\\Survey\\Download.cshtml",
+              "RelativeToolTip": "Exit_Interview_Analytics\\Views\\Survey\\Download.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-13T12:13:51.469Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
